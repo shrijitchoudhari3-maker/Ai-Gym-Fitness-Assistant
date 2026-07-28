@@ -136,7 +136,7 @@ def render_dietician():
     st.header("AI Dietician & Calorie Coach")
     with st.form("diet_form"):
         c1, c2, c3 = st.columns(3)
-        name = c1.text_input("Name", "Lavanya")
+        name = c1.text_input("Name", "Shrijit")
         age = c2.number_input("Age", min_value=12, max_value=90, value=20)
         gender = c3.selectbox("Gender", ["female", "male"])
         c4, c5 = st.columns(2)
@@ -192,7 +192,7 @@ def render_smart_gym():
 def render_habit_tracker():
     st.header("AI Fitness Habit Tracker")
     c1, c2, c3 = st.columns(3)
-    name = c1.text_input("User name", "Lavanya")
+    name = c1.text_input("User name", "Shrijit")
     streak = c2.number_input("Current streak", min_value=0, value=5)
     missed = c3.number_input("Missed last week", min_value=0, max_value=7, value=1)
     stress = st.slider("Stress level", 1, 10, 4)

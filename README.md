@@ -1,5 +1,5 @@
 # ⚡ AI Gym & Fitness Assistant
-### Unlox Academy — Major Project | Lavanya Rane | B.Tech AI & ML, MIT-ADT University
+### Unlox Academy — Major Project | Shrijit Choudhari | B.Tech AI & ML, MIT-ADT University
 
 ---
 
@@ -214,4 +214,4 @@ ai-gym-fitness/
 
 ---
 
-*Submitted by: Lavanya Rane | Unlox Academy AI/ML Internship | MIT-ADT University, Pune*
+*Submitted by: Shrijit choudhari | Unlox Academy AI/ML Internship | MIT-ADT University, Pune*

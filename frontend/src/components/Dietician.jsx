@@ -2,7 +2,7 @@ import { useState } from "react";
 import { API } from "../api";
 
 export default function Dietician() {
-  const [form, setForm] = useState({ name: "Lavanya", age: 20, gender: "female", height_cm: 162, weight_kg: 55, goal: "maintain", activity_level: "moderate", dietary_preference: "vegetarian", allergies: [] });
+  const [form, setForm] = useState({ name: "Shrijit", age: 20, gender: "male", height_cm: 180, weight_kg: 90, goal: "maintain", activity_level: "moderate", dietary_preference: "vegetarian", allergies: [] });
   const [plan, setPlan] = useState(null);
   const [grocery, setGrocery] = useState(null);
   const [loading, setLoading] = useState(false);
